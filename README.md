@@ -1,6 +1,6 @@
 # Hi, I'm Thu Mai 👋
 
-Data Engineer Intern from Ho Chi Minh City, Vietnam. I study Management Information Systems at UEL (VNU-HCM) and I like turning messy source data into tables people can trust.
+I study Management Information Systems at UEL (VNU-HCM) and I like turning messy source data into tables people can trust.
 
 # 🎯 What I focus on
 
